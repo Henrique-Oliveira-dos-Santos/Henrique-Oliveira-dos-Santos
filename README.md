@@ -1,15 +1,14 @@
-<!-- Perfil profissional de Henrique Oliveira dos Santos -->
 <div align="center">
 
 # Henrique Oliveira dos Santos
 
-### Desenvolvedor em formação · Web · Aplicações · Automação
+**Desenvolvedor em formação**
 
-Desenvolvo projetos digitais enquanto aprofundo meus conhecimentos em programação. Gosto de transformar ideias em soluções práticas, com interfaces claras, organização e atenção à experiência de quem utiliza.
+Desenvolvimento web · Aplicações · Automação
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Entrar_em_contato-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/558387627361)
-[![Instagram](https://img.shields.io/badge/Instagram-@henriq__ycler-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/henriq_ycler)
-[![GitHub](https://img.shields.io/badge/GitHub-henriq--ycler--js-181717?style=for-the-badge&logo=github)](https://github.com/henriq-ycler-js)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Falar_comigo-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/558387627361)
+[![Instagram](https://img.shields.io/badge/Instagram-@henriq__ycler-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/henriq_ycler)
+[![GitHub](https://img.shields.io/badge/GitHub-henriq--ycler--js-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/henriq-ycler-js)
 
 </div>
 
@@ -17,56 +16,59 @@ Desenvolvo projetos digitais enquanto aprofundo meus conhecimentos em programaç
 
 ## Sobre mim
 
-Sou desenvolvedor em formação, com interesse em desenvolvimento web, aplicações, ferramentas e automação. Aprendo colocando a mão na massa: estudo tecnologias, construo projetos próprios, testo funcionalidades e melhoro a documentação.
+Sou desenvolvedor em formação e gosto de transformar ideias em projetos digitais. Tenho interesse em criar sites, aplicações e ferramentas que sejam úteis, organizadas e fáceis de utilizar.
 
-Tenho atenção especial a:
-- Interfaces responsivas, intuitivas e fáceis de usar.
-- Código organizado e projetos bem documentados.
-- Testes, correções e evolução incremental.
-- Soluções úteis para situações reais.
+Aprendo desenvolvendo projetos próprios, testando soluções e aprimorando cada etapa — da interface ao funcionamento.
 
 ## Tecnologias e ferramentas
 
-<div align="center">
+**Desenvolvimento web**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111111)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=terminal&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-</div>
+**Backend, dados e automação**
 
-*Tecnologias utilizadas em estudos e projetos pessoais; esta lista não representa certificações profissionais.*
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=111)
 
-## Projetos em destaque
+**Aplicações e ferramentas**
 
-### NineCast — Projeto web demonstrativo
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=flat-square&logo=terminal&logoColor=white)
 
-Plataforma web de publicações multimídia desenvolvida como projeto demonstrativo para apresentar conhecimentos em desenvolvimento web e integração com serviços de banco de dados. **O projeto não está atualmente em utilização ou operação como serviço.**
+<sub>Tecnologias utilizadas em estudos e projetos pessoais. Não representam certificações profissionais.</sub>
 
-- Desenvolvimento de interface web.
+## Projetos selecionados
+
+### NineCast — Plataforma web demonstrativa
+
+Projeto de plataforma de publicações multimídia, desenvolvido para demonstrar conhecimentos em desenvolvimento web e integração com serviços de dados.
+
+- Interface para apresentação de conteúdo.
 - Integração com Firebase e Cloud Firestore.
 - Organização de publicações por categorias.
-- Recursos para exibição de conteúdo multimídia.
+- Exibição de conteúdo multimídia.
 
-**Repositório:** [NineCast-projeto-de-portigues](https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues)
+<sub>Projeto demonstrativo; não está atualmente em operação ou utilização como serviço.</sub>
 
-### Atividade de Português
+[**Ver repositório →**](https://github.com/henriq-ycler-js/NineCast-projeto-de-portigues)
 
-Projeto digital educacional com conteúdo organizado em capítulos e recursos multimídia.
+### Atividade de Português — Projeto educacional
 
-- Navegação por conteúdo.
+Experiência digital com conteúdo organizado em capítulos e recursos multimídia.
+
+- Navegação entre conteúdos.
 - Imagens e arquivos de áudio.
-- Estrutura desenvolvida com tecnologias web.
+- Desenvolvimento com tecnologias web.
 
-**Repositório:** [atividade-de-portugues](https://github.com/henriq-ycler-js/atividade-de-portugues)
+[**Ver repositório →**](https://github.com/henriq-ycler-js/atividade-de-portugues)
 
 ## Contato
 
@@ -77,7 +79,5 @@ Projeto digital educacional com conteúdo organizado em capítulos e recursos mu
 ---
 
 <div align="center">
-
-*Aprendendo, construindo e evoluindo um projeto de cada vez.*
-
+<sub>Construindo, aprendendo e evoluindo a cada projeto.</sub>
 </div>
