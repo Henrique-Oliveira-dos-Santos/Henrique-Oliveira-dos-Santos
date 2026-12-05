@@ -11,7 +11,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=39F58A&center=true&vCenter=true&width=650&lines=Desenvolvedor+em+formação;Criando+projetos+Web+e+Android;Aprendendo%2C+construindo+e+evoluindo" alt="Texto animado: desenvolvedor em formação">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=39F58A&center=true&vCenter=true&width=650&lines=Desenvolvedor+de+software;Criando+aplicativos%2C+sites+e+sistemas;Desenvolvendo+automações+e+soluções+digitais" alt="Texto animado: desenvolvedor de software">
 
 </div>
 
@@ -19,13 +19,13 @@
 
 ## Olá! Eu sou Henrique 👋
 
-Sou desenvolvedor em formação e gosto de transformar ideias em projetos digitais. Tenho interesse em **desenvolvimento web, aplicativos Android e automação**. Aprendo construindo projetos próprios, do planejamento da interface à lógica, integração com dados e evolução das funcionalidades.
+Sou **desenvolvedor de software** e crio soluções digitais, incluindo **softwares, aplicativos Android, sites, sistemas e automações**. Trabalho em projetos próprios, cuidando de etapas como planejamento, desenvolvimento da interface, lógica, integração com dados e implementação de funcionalidades.
 
-Meu objetivo é criar soluções úteis, com boa experiência de uso, código organizado e documentação que ajude outras pessoas a entender o projeto.
+Estou sempre aprimorando meus conhecimentos e buscando evoluir a qualidade dos projetos, com foco em soluções úteis, boa experiência de uso, código organizado e documentação clara.
 
 ## Tecnologias e ferramentas
 
-Tecnologias que venho estudando e utilizando nos meus projetos:
+Tecnologias que utilizo e continuo aprimorando no desenvolvimento dos meus projetos:
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,kotlin,firebase,git,github,linux&perline=6" alt="HTML, CSS, JavaScript, TypeScript, Node.js, Python, Kotlin, Firebase, Git, GitHub e Linux">
