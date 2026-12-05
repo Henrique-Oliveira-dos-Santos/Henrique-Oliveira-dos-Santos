@@ -8,9 +8,6 @@
 <a href="https://github.com/Henrique-Oliveira-dos-Santos/henriq-js-sites-github-io">
   <img src="https://img.shields.io/badge/Portfólio-Site%20e%20serviços-123B2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio">
 </a>
-<a href="https://wa.me/558387627361">
-  <img src="https://img.shields.io/badge/Contato-WhatsApp-168A50?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</a>
 
 <br>
 
@@ -108,9 +105,6 @@ Estou aberto a conversar sobre projetos, ideias, colaboração e oportunidades d
 
 <div align="center">
 
-<a href="https://wa.me/558387627361">
-  <img src="https://img.shields.io/badge/WhatsApp-Falar%20comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
-</a>
 <a href="https://instagram.com/henriq_ycler">
   <img src="https://img.shields.io/badge/Instagram-@henriq__ycler-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
