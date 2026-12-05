@@ -111,6 +111,9 @@ Estou aberto a conversar sobre projetos, ideias, colaboração e oportunidades d
 <a href="https://github.com/Henrique-Oliveira-dos-Santos">
   <img src="https://img.shields.io/badge/GitHub-Henrique--Oliveira--dos--Santos-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
+<a href="https://wa.me/558387627361">
+  <img src="https://img.shields.io/badge/WhatsApp-Fale%20comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp — Fale comigo">
+</a>
 
 <br><br>
 
