@@ -39,6 +39,41 @@ Tecnologias que utilizo e continuo aprimorando no desenvolvimento dos meus proje
 
 ## Projetos em destaque
 
+### 🤖 J.A.R.V.I.S. — Assistente pessoal com IA para WhatsApp
+
+<div align="center">
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S">
+    <img src="https://raw.githubusercontent.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S/main/assets/jarvis-brand.svg" alt="J.A.R.V.I.S. — Personal AI Assistant" width="92%">
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Node.js-22.13%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/WhatsApp-Baileys-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <br>
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S">
+    <img src="https://img.shields.io/badge/ACESSAR%20REPOSITÓRIO- J.A.R.V.I.S-173D2A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar repositório J.A.R.V.I.S">
+  </a>
+</div>
+
+Assistente pessoal desenvolvido em **JavaScript (Node.js)** para integração com o WhatsApp. O projeto combina conversa com inteligência artificial, automações, ferramentas de mídia e armazenamento local.
+
+**Principais recursos:**
+- Integração com WhatsApp por meio da biblioteca Baileys.
+- Assistente de IA com histórico e seleção de ferramentas.
+- Persistência local com SQLite e memória configurável.
+- Ferramentas para áudio, vídeo, imagens, figurinhas e downloads.
+- Scripts de configuração, diagnóstico, auditoria e atualização.
+- Inicialização rápida no Termux, iniciando o FreeLLMAPI instalado separadamente e depois o J.A.R.V.I.S.
+
+**Tecnologias:** JavaScript ES Modules, Node.js 22.13+, Baileys, SQLite, FFmpeg e FreeLLMAPI.
+
+**O que demonstra:** desenvolvimento back-end com Node.js, integração com APIs e serviços, automação, persistência de dados, organização modular e documentação técnica.
+
+<sub>O FreeLLMAPI é uma dependência externa e permanece separado deste repositório.</sub>
+
+### 🎧 RAWBEAT — Player de música para Android
+
 ### 🎧 RAWBEAT — Player de música para Android
 
 <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT">
