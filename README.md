@@ -52,7 +52,7 @@ Tecnologias que utilizo e continuo aprimorando no desenvolvimento dos meus proje
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
   <br>
   <a href="https://github.com/Henrique-Oliveira-dos-Santos/J.A.R.V.I.S">
-    <img src="https://img.shields.io/badge/ACESSAR%20REPOSITÓRIO- J.A.R.V.I.S-173D2A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar repositório J.A.R.V.I.S">
+    <img src="https://img.shields.io/badge/ACESSAR%20REPOSITÓRIO-J.A.R.V.I.S-173D2A?style=for-the-badge&logo=github&logoColor=white" alt="Acessar repositório J.A.R.V.I.S">
   </a>
 </div>
 
