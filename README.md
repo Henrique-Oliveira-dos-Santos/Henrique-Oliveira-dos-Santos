@@ -5,8 +5,8 @@
 <a href="https://github.com/Henrique-Oliveira-dos-Santos">
   <img src="https://img.shields.io/badge/GitHub-Ver%20projetos-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
-<a href="https://github.com/Henrique-Oliveira-dos-Santos/henriq-js-sites-github-io">
-  <img src="https://img.shields.io/badge/Portfólio-Site%20e%20serviços-123B2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio">
+<a href="https://henrique-oliveira-dos-santos.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/Portfólio-Abrir%20site-123B2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio">
 </a>
 
 <br>
@@ -22,6 +22,21 @@
 Sou **desenvolvedor de software** e crio soluções digitais, incluindo **softwares, aplicativos Android, sites, sistemas e automações**. Trabalho em projetos próprios, cuidando de etapas como planejamento, desenvolvimento da interface, lógica, integração com dados e implementação de funcionalidades.
 
 Estou sempre aprimorando meus conhecimentos e buscando evoluir a qualidade dos projetos, com foco em soluções úteis, boa experiência de uso, código organizado e documentação clara.
+
+## 🌐 Portfólio profissional
+
+<div align="center">
+
+<a href="https://henrique-oliveira-dos-santos.github.io/portfolio/">
+  <img src="https://img.shields.io/badge/ABRIR%20PORTFÓLIO-VER%20SITE-173D2A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abrir meu portfólio profissional">
+</a>
+<a href="https://github.com/Henrique-Oliveira-dos-Santos/portfolio">
+  <img src="https://img.shields.io/badge/CÓDIGO-FONTE%20NO%20GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Código-fonte do portfólio">
+</a>
+
+</div>
+
+Meu espaço principal de apresentação: reúne projetos selecionados, tecnologias utilizadas, informações sobre meu trabalho e formas de contato. O site foi desenvolvido com **HTML, CSS e JavaScript**, sem backend ou etapa de build.
 
 ## Tecnologias e ferramentas
 
