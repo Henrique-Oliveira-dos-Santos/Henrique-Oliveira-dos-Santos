@@ -35,6 +35,7 @@ Tecnologias que utilizo e continuo aprimorando no desenvolvimento dos meus proje
   <img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JavaScript-163D2B?style=flat-square" alt="Desenvolvimento web">
   <img src="https://img.shields.io/badge/Android-Kotlin%20%7C%20Jetpack%20Compose-163D2B?style=flat-square" alt="Desenvolvimento Android">
   <img src="https://img.shields.io/badge/Dados-Firebase%20%7C%20Firestore-163D2B?style=flat-square" alt="Dados e Firebase">
+  <img src="https://img.shields.io/badge/Python-C%20%7C%20Cython%20%7C%20OpenCV-163D2B?style=flat-square" alt="Python, Cython e OpenCV">
 </p>
 
 ## Projetos em destaque
@@ -74,18 +75,43 @@ Assistente pessoal desenvolvido em **JavaScript (Node.js)** para integração co
 
 ### 🎧 RAWBEAT — Player de música para Android
 
-### 🎧 RAWBEAT — Player de música para Android
-
 <a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT">
   <img src="https://img.shields.io/badge/VER%20PROJETO-RAWBEAT-173D2A?style=for-the-badge&logo=github&logoColor=white" alt="Ver RAWBEAT no GitHub">
 </a>
-<a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases/tag/v0.6.7">
-  <img src="https://img.shields.io/badge/VERSÃO-0.6.7-1F9D55?style=for-the-badge&logo=android&logoColor=white" alt="RAWBEAT versão 0.6.7">
+<a href="https://github.com/Henrique-Oliveira-dos-Santos/RAWBEAT/releases">
+  <img src="https://img.shields.io/badge/BAIXAR-RELEASES-1F9D55?style=for-the-badge&logo=android&logoColor=white" alt="Releases do RAWBEAT">
 </a>
 
 Aplicativo Android de reprodução musical local, desenvolvido com **Kotlin, Jetpack Compose e AndroidX Media3**. O projeto reúne biblioteca musical, playlists, reprodução em segundo plano, recursos de áudio e backup da organização da biblioteca sem duplicar os arquivos de música.
 
 **O que demonstra:** desenvolvimento Android, interface declarativa, persistência local, integração com serviços de reprodução e evolução incremental de funcionalidades.
+
+### 🧩 PIXEL2ASCII — Conversor de mídia para arte ASCII
+
+<div align="center">
+  <a href="https://github.com/Henrique-Oliveira-dos-Santos/PIXEL2ASCII">
+    <img src="https://img.shields.io/badge/ABRIR%20PROJETO-PIXEL2ASCII-173D2A?style=for-the-badge&logo=github&logoColor=white" alt="Abrir PIXEL2ASCII no GitHub">
+  </a>
+  <br>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Cython%20%2F%20C-Nativo-555555?style=flat-square" alt="Cython e C">
+  <img src="https://img.shields.io/badge/OpenCV%20%2F%20C%2B%2B-Opcional-5C3EE8?style=flat-square" alt="OpenCV e C++">
+  <img src="https://img.shields.io/badge/Termux%20%7C%20Linux%20%7C%20Windows-Multiplataforma-1F9D55?style=flat-square" alt="Multiplataforma">
+</div>
+
+Ferramenta de terminal que transforma **imagens, GIFs e vídeos em arte ASCII**, com prévias animadas, menu interativo e opções de visualização em preto e branco, colorido ou estilo Matrix.
+
+**Principais recursos:**
+- Conversão e exportação de imagens, GIFs e vídeos.
+- Prévia animada reproduzida diretamente no terminal.
+- Menu com caveira ASCII animada.
+- Ajustes de largura, caracteres, cores e FPS.
+- Núcleo C/Cython e processamento OpenCV/C++ opcionais.
+- Instalação documentada para Windows, Linux e Android/Termux.
+
+**Tecnologias:** Python, Cython, C, C++, OpenCV, NumPy, Pillow e FFmpeg.
+
+**O que demonstra:** processamento de mídia, programação multiplataforma, integração entre Python e código nativo, otimização e criação de ferramentas para terminal.
 
 ### 🌐 Henriq_js — Site de apresentação
 
